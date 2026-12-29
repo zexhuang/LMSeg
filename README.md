@@ -84,7 +84,7 @@ For GT labels, given the large area and high point density of the Budj Bim lands
 
 ### **Dataset Download**
 
-[**BBW dataset**](https://mediaflux.researchsoftware.unimelb.edu.au:443/mflux/share.mfjp?_token=HCHeyv8c5SWFWu8sJpKj1128312185&browser=true&filename=BBW%20dataset.zip)
+[**BBW dataset**](https://mediaflux.researchsoftware.unimelb.edu.au:443/mflux/share.mfjp?_token=m236R6wTRvfuTMCjwVnB1128347960&browser=true&filename=BBW%20dataset.zip)
 
 ## **Model Training**
 
@@ -102,8 +102,8 @@ python3 train/train_lmseg_bbw.py --cfg=cfg/bbw/lmseg_feature.yaml
 
 Pretrained model checkpoints are available for download:
 
-* [**SUM checkpoint**](https://mediaflux.researchsoftware.unimelb.edu.au:443/mflux/share.mfjp?_token=Lr1N3BlBZCUB4534CouA1128312183&browser=true&filename=sum.zip)
-* [**BBW checkpoint**](https://mediaflux.researchsoftware.unimelb.edu.au:443/mflux/share.mfjp?_token=jCTC2QRJMVZu7nuPVjqJ1128312181&browser=true&filename=bbw.zip)
+* [**SUM checkpoint**](https://mediaflux.researchsoftware.unimelb.edu.au:443/mflux/share.mfjp?_token=drlrQpWHpaC4pzRMsNfo1128347956&browser=true&filename=sum.zip)
+* [**BBW checkpoint**](https://mediaflux.researchsoftware.unimelb.edu.au:443/mflux/share.mfjp?_token=d72EybfJoNuxDpxFVgQe1128347958&browser=true&filename=bbw.zip)
   
 After downloading, the model checkpoints can be found at:
 
